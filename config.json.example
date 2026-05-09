@@ -1,0 +1,6 @@
+{
+  "api_token": "your-mineru-api-token-here",
+  "api_base_url": "https://mineru.net/api/v4",
+  "poll_interval_seconds": 5,
+  "max_poll_attempts": 120
+}
